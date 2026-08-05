@@ -1,0 +1,14 @@
+{
+  "name": "blackops-blackout-protocol",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A wave-survival FPS written from scratch on WebGL 2 — no engine, no asset files.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

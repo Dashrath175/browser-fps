@@ -1,0 +1,8 @@
+node_modules/
+.vercel
+.DS_Store
+Thumbs.db
+*.log
+
+# scratch harnesses live outside the repo; anything matching this prefix is one
+_*.html
